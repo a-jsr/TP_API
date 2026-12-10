@@ -55,7 +55,3 @@ Le programme analyse les données des utilisateurs et calcule :
 - Le nombre d'albums.
 
 Les résultats sont exportés en CSV et JSON.
-
----
-
-**Projet réalisé dans le cadre d'un TP Python – API REST.**
